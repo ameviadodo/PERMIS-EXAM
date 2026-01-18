@@ -1,0 +1,7 @@
+{
+  "name": "Benin-Togo Driving Pro",
+  "description": "An interactive mock exam app for driving tests in Togo and Benin, featuring timed questions, category-specific tests, and detailed performance analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
